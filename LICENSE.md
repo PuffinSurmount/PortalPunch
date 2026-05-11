@@ -15,7 +15,7 @@
 2. **Extract files** to any folder of your choice
 3. **Run the executable** without any additional setup
 
-## ✨ Features
+## ✨ Features:
 
 - **Advanced Aim Assistance** - Precision targeting system
 - **Enhanced Visibility** - Improved player detection
